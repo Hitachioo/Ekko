@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BEC1B1C22FAA89B700DA2B57 /* CoreML.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BEC1B1C12FAA89B700DA2B57 /* CoreML.framework */; };
+		BEC1B1C42FAA89C300DA2B57 /* Vision.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BEC1B1C32FAA89C300DA2B57 /* Vision.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		BEC1B1802FAA893100DA2B57 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,9 +29,11 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		BEC1B1722FAA892F00DA2B57 /* ProyectoCompleto.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ProyectoCompleto.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BEC1B1722FAA892F00DA2B57 /* EKKO.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EKKO.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BEC1B17F2FAA893100DA2B57 /* ProyectoCompletoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ProyectoCompletoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		BEC1B1892FAA893100DA2B57 /* ProyectoCompletoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ProyectoCompletoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BEC1B1C12FAA89B700DA2B57 /* CoreML.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreML.framework; path = System/Library/Frameworks/CoreML.framework; sourceTree = SDKROOT; };
+		BEC1B1C32FAA89C300DA2B57 /* Vision.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Vision.framework; path = System/Library/Frameworks/Vision.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -52,6 +59,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BEC1B1C42FAA89C300DA2B57 /* Vision.framework in Frameworks */,
+				BEC1B1C22FAA89B700DA2B57 /* CoreML.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +87,7 @@
 				BEC1B1742FAA892F00DA2B57 /* ProyectoCompleto */,
 				BEC1B1822FAA893100DA2B57 /* ProyectoCompletoTests */,
 				BEC1B18C2FAA893100DA2B57 /* ProyectoCompletoUITests */,
+				BEC1B1C02FAA89B700DA2B57 /* Frameworks */,
 				BEC1B1732FAA892F00DA2B57 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -85,19 +95,28 @@
 		BEC1B1732FAA892F00DA2B57 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				BEC1B1722FAA892F00DA2B57 /* ProyectoCompleto.app */,
+				BEC1B1722FAA892F00DA2B57 /* EKKO.app */,
 				BEC1B17F2FAA893100DA2B57 /* ProyectoCompletoTests.xctest */,
 				BEC1B1892FAA893100DA2B57 /* ProyectoCompletoUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
+		BEC1B1C02FAA89B700DA2B57 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				BEC1B1C32FAA89C300DA2B57 /* Vision.framework */,
+				BEC1B1C12FAA89B700DA2B57 /* CoreML.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		BEC1B1712FAA892F00DA2B57 /* ProyectoCompleto */ = {
+		BEC1B1712FAA892F00DA2B57 /* EKKO */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = BEC1B1932FAA893100DA2B57 /* Build configuration list for PBXNativeTarget "ProyectoCompleto" */;
+			buildConfigurationList = BEC1B1932FAA893100DA2B57 /* Build configuration list for PBXNativeTarget "EKKO" */;
 			buildPhases = (
 				BEC1B16E2FAA892F00DA2B57 /* Sources */,
 				BEC1B16F2FAA892F00DA2B57 /* Frameworks */,
@@ -110,11 +129,11 @@
 			fileSystemSynchronizedGroups = (
 				BEC1B1742FAA892F00DA2B57 /* ProyectoCompleto */,
 			);
-			name = ProyectoCompleto;
+			name = EKKO;
 			packageProductDependencies = (
 			);
 			productName = ProyectoCompleto;
-			productReference = BEC1B1722FAA892F00DA2B57 /* ProyectoCompleto.app */;
+			productReference = BEC1B1722FAA892F00DA2B57 /* EKKO.app */;
 			productType = "com.apple.product-type.application";
 		};
 		BEC1B17E2FAA893100DA2B57 /* ProyectoCompletoTests */ = {
@@ -192,6 +211,7 @@
 			knownRegions = (
 				en,
 				Base,
+				es,
 			);
 			mainGroup = BEC1B1692FAA892F00DA2B57;
 			minimizedProjectReferenceProxies = 1;
@@ -200,7 +220,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				BEC1B1712FAA892F00DA2B57 /* ProyectoCompleto */,
+				BEC1B1712FAA892F00DA2B57 /* EKKO */,
 				BEC1B17E2FAA893100DA2B57 /* ProyectoCompletoTests */,
 				BEC1B1882FAA893100DA2B57 /* ProyectoCompletoUITests */,
 			);
@@ -258,12 +278,12 @@
 /* Begin PBXTargetDependency section */
 		BEC1B1812FAA893100DA2B57 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = BEC1B1712FAA892F00DA2B57 /* ProyectoCompleto */;
+			target = BEC1B1712FAA892F00DA2B57 /* EKKO */;
 			targetProxy = BEC1B1802FAA893100DA2B57 /* PBXContainerItemProxy */;
 		};
 		BEC1B18B2FAA893100DA2B57 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = BEC1B1712FAA892F00DA2B57 /* ProyectoCompleto */;
+			target = BEC1B1712FAA892F00DA2B57 /* EKKO */;
 			targetProxy = BEC1B18A2FAA893100DA2B57 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -329,6 +349,7 @@
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
@@ -386,6 +407,7 @@
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -400,6 +422,9 @@
 				DEVELOPMENT_TEAM = 4R6V249U8J;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = EKKO;
+				INFOPLIST_KEY_NSCameraUsageDescription = "\"Necesitamos acceso a la cámara para escanear materiales reciclables.\"";
+				INFOPLIST_KEY_NSSiriUsageDescription = "ProyectoCompleto usa Siri para abrir el escáner y el mapa de reciclaje.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -432,6 +457,9 @@
 				DEVELOPMENT_TEAM = 4R6V249U8J;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = EKKO;
+				INFOPLIST_KEY_NSCameraUsageDescription = "\"Necesitamos acceso a la cámara para escanear materiales reciclables.\"";
+				INFOPLIST_KEY_NSSiriUsageDescription = "ProyectoCompleto usa Siri para abrir el escáner y el mapa de reciclaje.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -550,7 +578,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		BEC1B1932FAA893100DA2B57 /* Build configuration list for PBXNativeTarget "ProyectoCompleto" */ = {
+		BEC1B1932FAA893100DA2B57 /* Build configuration list for PBXNativeTarget "EKKO" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				BEC1B1942FAA893100DA2B57 /* Debug */,
